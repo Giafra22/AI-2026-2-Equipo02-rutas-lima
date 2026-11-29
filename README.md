@@ -24,4 +24,4 @@ python verificar_proyecto.py
 python -m streamlit run app.py
 ```
 
-**Uso de IA y roles.** ChatGPT asistió en el código, generación de datos, pruebas y documentación. El equipo debe revisar, corregir y explicar los archivos; registrar aquí los cambios propios reales. Lucio: **[aporte y enlace a commit]**. Gianfranco: **[aporte y enlace a commit]**. Completar los enlaces antes de entregar.
+**Uso de IA y roles.** Se usó IA generativa como apoyo para preparar código del modelo de tráfico y ajustes de la aplicación. Gianfranco subió la primera versión y agregó las rutas posibles ([commits](https://github.com/Giafra22/AI-2026-2-Equipo02-rutas-lima/commit/75d7d7b206cdd7b1782fd98c8c1cd6ab2f99a02e), [2](https://github.com/Giafra22/AI-2026-2-Equipo02-rutas-lima/commit/01d728ebe466c2388561a64b6c07ab5353d64143)). Lucio integró la continuación y verificó los resultados en Streamlit ([commit](https://github.com/Giafra22/AI-2026-2-Equipo02-rutas-lima/commit/a0709561af337fdb7aec8a9090072dff854c5de3)).
